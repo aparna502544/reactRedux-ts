@@ -1,0 +1,31 @@
+// What is Redux?
+// Redux is a state management library used to manage application data in a centralized location. 
+// Normally, React components manage their own state using useState().
+// But when multiple components need the same data, managing state becomes difficult.
+
+// Example:
+
+// Imagine an e-commerce application.
+// - Navbar displays cart count.
+// - Product page adds products to the cart.
+// - Cart page displays cart items.
+// - Checkout page uses cart information.
+
+// Instead of passing data through multiple components using props, Redux allows all these components to access a centralized store.
+// Feature	            Context API	                Redux Toolkit
+// Type         	Built-in React feature	        External library
+// Installation	    No installation required	    Requires installation
+// State management	Shares state	                Centralized state management
+// Store	        No dedicated store	            Centralized store
+// Updates	        Usually useState/useReducer	    Actions and reducers
+// Best for	        Simple shared state	            Complex application state
+
+
+// What is Redux Toolkit?
+// Redux Toolkit (RTK) is the official recommended way to write Redux logic.
+
+// It simplifies Redux development using:
+// - configureStore()
+// - createSlice()
+// - createAsyncThunk()
+// - Built-in Redux DevTools support.
